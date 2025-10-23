@@ -11,7 +11,6 @@
         <item name="windowSplashScreenBackground">@color/white</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo_inset</item>
         <item name="android:windowSplashScreenBrandingImage">@drawable/ic_unitflow_branding</item>
-
         <item name="postSplashScreenTheme">@style/Theme.UnitFlow</item>
     </style>
 </resources>
